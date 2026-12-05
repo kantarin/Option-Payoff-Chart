@@ -19,3 +19,4 @@
 [data-theme="dark"] .primary{background:#6aab80;color:#10251a}
 [data-theme="dark"] .primary:hover{background:#83bd96}
 @media(max-width:560px){.top-right{gap:5px}.theme-toggle{padding:9px 8px;font-size:10px}.top-right .small{padding:9px 8px;font-size:10px}}
+.chart-controls .add-asset{align-self:end;padding:9px 10px;line-height:1.4}
